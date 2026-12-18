@@ -1,0 +1,12 @@
+{
+  "name": "cam-relay-server",
+  "version": "1.0.0",
+  "description": "Relay server and web viewer for approved camera streaming",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
